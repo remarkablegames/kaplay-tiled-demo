@@ -14,7 +14,6 @@ export default defineConfig([
 
     plugins: {
       'simple-import-sort': simpleImportSort,
-      js,
       prettier,
     },
 
@@ -26,7 +25,7 @@ export default defineConfig([
 
     languageOptions: {
       parserOptions: {
-        project: ['tsconfig.app.json', 'tsconfig.node.json'],
+        projectService: {},
         tsconfigRootDir: import.meta.dirname,
       },
     },
